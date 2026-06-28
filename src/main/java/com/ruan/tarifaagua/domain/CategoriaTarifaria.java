@@ -10,6 +10,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
+import jakarta.persistence.OrderBy;
 import jakarta.persistence.Table;
 
 import java.util.ArrayList;
@@ -32,6 +33,7 @@ public class CategoriaTarifaria {
     private Categoria categoria;
 
     @OneToMany(mappedBy = "categoria", cascade = CascadeType.ALL, orphanRemoval = true)
+    @OrderBy("inicio ASC")
     private List<FaixaConsumo> faixas = new ArrayList<>();
 
     public void adicionarFaixa(FaixaConsumo faixa) {
