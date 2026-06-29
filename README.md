@@ -2,6 +2,18 @@
 
 API REST para gerenciar e calcular tarifas de água com base em **categorias de consumidores** e **faixas progressivas de consumo**. O sistema é totalmente parametrizável: as tarifas e faixas vivem no banco de dados, permitindo ajustes sem alteração de código.
 
+## Deploy / Demo
+
+| Recurso | URL |
+|---------|-----|
+| 🌐 Aplicação web (frontend) | https://tarifa-agua-front.vercel.app |
+| 🔌 API (backend) | https://tarifa-agua.onrender.com |
+
+- **Backend:** hospedado no **Render** (Docker), com **PostgreSQL** gerenciado. O schema e os dados de exemplo são criados automaticamente pelo Flyway no deploy.
+- **Frontend:** hospedado na **Vercel**, consumindo a API acima.
+
+> Observação: o backend está no plano gratuito do Render, que hiberna após períodos de inatividade. A primeira requisição pode levar alguns segundos enquanto o serviço "acorda".
+
 ## Stack Tecnológica
 
 - **Java 21**
